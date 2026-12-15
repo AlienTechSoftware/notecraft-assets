@@ -1,0 +1,4 @@
+# A clone does not download the two large OneNote samples. Fetch them when a manual import test needs them:
+#   git lfs pull --include="shared/fixtures/import/3p/onenote.rs/samples/Large*.one" --exclude=""
+[lfs]
+	fetchexclude = shared/fixtures/import/3p/onenote.rs/samples/Large*.one
