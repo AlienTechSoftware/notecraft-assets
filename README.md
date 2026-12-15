@@ -87,7 +87,7 @@ Every file has its provenance and licence status in [`ATTRIBUTION.md`](ATTRIBUTI
 
 ## Related repositories
 
-- [**notecraft**](https://github.com/AlienTechSoftware/notecraft): the desktop app and the source of these assets.
+- [**notecraft**](https://github.com/AlienTechSoftware/notecraft): the desktop app. It pins one commit of this repository in `assets.lock`. How the two connect is in [`docs/relationship.md`](docs/relationship.md).
 - [**notecraft-android**](https://github.com/AlienTechSoftware/notecraft-android): the touch app.
 
 ---
