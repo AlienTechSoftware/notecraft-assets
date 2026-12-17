@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	L’image d’origine est indisponible.
 @id	ui.crop_restored	Image d’origine restaurée
 @id	ui.crop_done	Image rognée
+@id	ui.edit_styles	Modifier les styles...
+@id	ui.edit_styles_title	Modifier les styles
+@id	ui.style_preset_label	Préréglage
+@id	ui.style_preset_default	Par défaut
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	Personnalisé
+@id	ui.save_preset	Enregistrer le préréglage...
+@id	ui.delete_preset	Supprimer le préréglage
+@id	ui.apply_globally	Appliquer globalement
+@id	ui.apply_to_notebook	Appliquer au carnet
+@id	ui.use_global_styles	Utiliser le global
+@id	ui.reset_style	Réinitialiser le style
+@id	ui.style_size	Taille
+@id	ui.theme_default	Thème par défaut
+@id	ui.style_preview	Aperçu
+@id	ui.save_preset_title	Enregistrer le préréglage de style
+@id	ui.preset_name	Nom du préréglage
+@id	ui.save	Enregistrer

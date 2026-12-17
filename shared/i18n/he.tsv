@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	התמונה המקורית אינה זמינה.
 @id	ui.crop_restored	התמונה המקורית שוחזרה
 @id	ui.crop_done	התמונה נחתכה
+@id	ui.edit_styles	עריכת סגנונות...
+@id	ui.edit_styles_title	עריכת סגנונות
+@id	ui.style_preset_label	הגדרה מוכנה
+@id	ui.style_preset_default	ברירת מחדל
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	מותאם אישית
+@id	ui.save_preset	שמירת הגדרה מוכנה...
+@id	ui.delete_preset	מחיקת הגדרה מוכנה
+@id	ui.apply_globally	החלה גלובלית
+@id	ui.apply_to_notebook	החלה על המחברת
+@id	ui.use_global_styles	שימוש גלובלי
+@id	ui.reset_style	איפוס סגנון
+@id	ui.style_size	גודל
+@id	ui.theme_default	ברירת מחדל של ערכת הנושא
+@id	ui.style_preview	תצוגה מקדימה
+@id	ui.save_preset_title	שמירת הגדרה מוכנה של סגנון
+@id	ui.preset_name	שם הגדרה מוכנה
+@id	ui.save	שמור

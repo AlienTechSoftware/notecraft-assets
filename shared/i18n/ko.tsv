@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	원본 이미지를 사용할 수 없습니다.
 @id	ui.crop_restored	원본 이미지를 복원했습니다
 @id	ui.crop_done	이미지를 잘랐습니다
+@id	ui.edit_styles	스타일 편집...
+@id	ui.edit_styles_title	스타일 편집
+@id	ui.style_preset_label	프리셋
+@id	ui.style_preset_default	기본값
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	사용자 지정
+@id	ui.save_preset	프리셋 저장...
+@id	ui.delete_preset	프리셋 삭제
+@id	ui.apply_globally	전체에 적용
+@id	ui.apply_to_notebook	노트북에 적용
+@id	ui.use_global_styles	전체 사용
+@id	ui.reset_style	스타일 초기화
+@id	ui.style_size	크기
+@id	ui.theme_default	테마 기본값
+@id	ui.style_preview	미리 보기
+@id	ui.save_preset_title	스타일 프리셋 저장
+@id	ui.preset_name	프리셋 이름
+@id	ui.save	저장

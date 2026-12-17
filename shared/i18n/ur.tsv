@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	اصل تصویر دستیاب نہیں ہے۔
 @id	ui.crop_restored	اصل تصویر بحال کر دی گئی
 @id	ui.crop_done	تصویر تراش دی گئی
+@id	ui.edit_styles	اسٹائلز میں ترمیم کریں...
+@id	ui.edit_styles_title	اسٹائلز میں ترمیم کریں
+@id	ui.style_preset_label	پری سیٹ
+@id	ui.style_preset_default	ڈیفالٹ
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	کسٹم
+@id	ui.save_preset	پری سیٹ محفوظ کریں...
+@id	ui.delete_preset	پری سیٹ حذف کریں
+@id	ui.apply_globally	عالمی طور پر لاگو کریں
+@id	ui.apply_to_notebook	نوٹ بک پر لاگو کریں
+@id	ui.use_global_styles	عالمی استعمال کریں
+@id	ui.reset_style	اسٹائل ری سیٹ کریں
+@id	ui.style_size	سائز
+@id	ui.theme_default	تھیم کا ڈیفالٹ
+@id	ui.style_preview	پیش نظارہ
+@id	ui.save_preset_title	اسٹائل پری سیٹ محفوظ کریں
+@id	ui.preset_name	پری سیٹ کا نام
+@id	ui.save	محفوظ کریں
