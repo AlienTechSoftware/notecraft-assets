@@ -1,6 +1,6 @@
 # Logos
 
-All NoteCraft logo files live in `assets/brand/`.
+All NoteCraft logo files live in `shared/brand/`.
 
 ## Files
 
