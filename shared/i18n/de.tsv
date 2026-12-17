@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	Das Originalbild ist nicht verfügbar.
 @id	ui.crop_restored	Originalbild wiederhergestellt
 @id	ui.crop_done	Bild zugeschnitten
+@id	ui.edit_styles	Stile bearbeiten...
+@id	ui.edit_styles_title	Stile bearbeiten
+@id	ui.style_preset_label	Voreinstellung
+@id	ui.style_preset_default	Standard
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	Benutzerdefiniert
+@id	ui.save_preset	Voreinstellung speichern...
+@id	ui.delete_preset	Voreinstellung löschen
+@id	ui.apply_globally	Global anwenden
+@id	ui.apply_to_notebook	Auf Notizbuch anwenden
+@id	ui.use_global_styles	Global verwenden
+@id	ui.reset_style	Stil zurücksetzen
+@id	ui.style_size	Größe
+@id	ui.theme_default	Designstandard
+@id	ui.style_preview	Vorschau
+@id	ui.save_preset_title	Stil-Voreinstellung speichern
+@id	ui.preset_name	Name der Voreinstellung
+@id	ui.save	Speichern

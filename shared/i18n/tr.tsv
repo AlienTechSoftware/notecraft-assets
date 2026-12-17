@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	Özgün resme ulaşılamıyor.
 @id	ui.crop_restored	Özgün resim geri yüklendi
 @id	ui.crop_done	Resim kırpıldı
+@id	ui.edit_styles	Stilleri düzenle...
+@id	ui.edit_styles_title	Stilleri düzenle
+@id	ui.style_preset_label	Ön ayar
+@id	ui.style_preset_default	Varsayılan
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	Özel
+@id	ui.save_preset	Ön ayarı kaydet...
+@id	ui.delete_preset	Ön ayarı sil
+@id	ui.apply_globally	Genel olarak uygula
+@id	ui.apply_to_notebook	Not defterine uygula
+@id	ui.use_global_styles	Genel olanı kullan
+@id	ui.reset_style	Stili sıfırla
+@id	ui.style_size	Boyut
+@id	ui.theme_default	Tema varsayılanı
+@id	ui.style_preview	Önizleme
+@id	ui.save_preset_title	Stil ön ayarını kaydet
+@id	ui.preset_name	Ön ayar adı
+@id	ui.save	Kaydet

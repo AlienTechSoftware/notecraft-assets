@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	मूल चित्र उपलब्ध नहीं है।
 @id	ui.crop_restored	मूल चित्र बहाल किया गया
 @id	ui.crop_done	चित्र क्रॉप किया गया
+@id	ui.edit_styles	शैलियाँ संपादित करें...
+@id	ui.edit_styles_title	शैलियाँ संपादित करें
+@id	ui.style_preset_label	प्रीसेट
+@id	ui.style_preset_default	डिफ़ॉल्ट
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	कस्टम
+@id	ui.save_preset	प्रीसेट सहेजें...
+@id	ui.delete_preset	प्रीसेट हटाएं
+@id	ui.apply_globally	सभी जगह लागू करें
+@id	ui.apply_to_notebook	नोटबुक पर लागू करें
+@id	ui.use_global_styles	वैश्विक उपयोग करें
+@id	ui.reset_style	शैली रीसेट करें
+@id	ui.style_size	आकार
+@id	ui.theme_default	थीम का डिफ़ॉल्ट
+@id	ui.style_preview	पूर्वावलोकन
+@id	ui.save_preset_title	शैली प्रीसेट सहेजें
+@id	ui.preset_name	प्रीसेट का नाम
+@id	ui.save	सहेजें

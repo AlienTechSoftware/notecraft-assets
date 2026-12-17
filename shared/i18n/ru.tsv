@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	Исходное изображение недоступно.
 @id	ui.crop_restored	Исходное изображение восстановлено
 @id	ui.crop_done	Изображение обрезано
+@id	ui.edit_styles	Изменить стили...
+@id	ui.edit_styles_title	Изменение стилей
+@id	ui.style_preset_label	Пресет
+@id	ui.style_preset_default	По умолчанию
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	Пользовательский
+@id	ui.save_preset	Сохранить пресет...
+@id	ui.delete_preset	Удалить пресет
+@id	ui.apply_globally	Применить глобально
+@id	ui.apply_to_notebook	Применить к блокноту
+@id	ui.use_global_styles	Использовать глобальные
+@id	ui.reset_style	Сбросить стиль
+@id	ui.style_size	Размер
+@id	ui.theme_default	По умолчанию для темы
+@id	ui.style_preview	Предпросмотр
+@id	ui.save_preset_title	Сохранить пресет стиля
+@id	ui.preset_name	Название пресета
+@id	ui.save	Сохранить

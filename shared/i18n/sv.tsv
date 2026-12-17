@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	Originalbilden är inte tillgänglig.
 @id	ui.crop_restored	Originalbilden har återställts
 @id	ui.crop_done	Bilden har beskurits
+@id	ui.edit_styles	Redigera format...
+@id	ui.edit_styles_title	Redigera format
+@id	ui.style_preset_label	Förinställning
+@id	ui.style_preset_default	Standard
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	Anpassad
+@id	ui.save_preset	Spara förinställning...
+@id	ui.delete_preset	Ta bort förinställning
+@id	ui.apply_globally	Använd globalt
+@id	ui.apply_to_notebook	Använd på anteckningsboken
+@id	ui.use_global_styles	Använd global
+@id	ui.reset_style	Återställ format
+@id	ui.style_size	Storlek
+@id	ui.theme_default	Temats standard
+@id	ui.style_preview	Förhandsgranskning
+@id	ui.save_preset_title	Spara stilförinställning
+@id	ui.preset_name	Förinställningens namn
+@id	ui.save	Spara

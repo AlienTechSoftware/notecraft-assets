@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	تصویر اصلی در دسترس نیست.
 @id	ui.crop_restored	تصویر اصلی بازیابی شد
 @id	ui.crop_done	تصویر برش خورد
+@id	ui.edit_styles	ویرایش سبک‌ها...
+@id	ui.edit_styles_title	ویرایش سبک‌ها
+@id	ui.style_preset_label	پیش‌تنظیم
+@id	ui.style_preset_default	پیش‌فرض
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	سفارشی
+@id	ui.save_preset	ذخیره پیش‌تنظیم...
+@id	ui.delete_preset	حذف پیش‌تنظیم
+@id	ui.apply_globally	اعمال به‌صورت سراسری
+@id	ui.apply_to_notebook	اعمال روی دفترچه
+@id	ui.use_global_styles	استفاده از سراسری
+@id	ui.reset_style	بازنشانی سبک
+@id	ui.style_size	اندازه
+@id	ui.theme_default	پیش‌فرض تم
+@id	ui.style_preview	پیش‌نمایش
+@id	ui.save_preset_title	ذخیره پیش‌تنظیم سبک
+@id	ui.preset_name	نام پیش‌تنظیم
+@id	ui.save	ذخیره

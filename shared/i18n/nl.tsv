@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	De oorspronkelijke afbeelding is niet beschikbaar.
 @id	ui.crop_restored	Oorspronkelijke afbeelding hersteld
 @id	ui.crop_done	Afbeelding bijgesneden
+@id	ui.edit_styles	Stijlen bewerken...
+@id	ui.edit_styles_title	Stijlen bewerken
+@id	ui.style_preset_label	Voorinstelling
+@id	ui.style_preset_default	Standaard
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	Aangepast
+@id	ui.save_preset	Voorinstelling opslaan...
+@id	ui.delete_preset	Voorinstelling verwijderen
+@id	ui.apply_globally	Globaal toepassen
+@id	ui.apply_to_notebook	Toepassen op notitieblok
+@id	ui.use_global_styles	Globaal gebruiken
+@id	ui.reset_style	Stijl herstellen
+@id	ui.style_size	Formaat
+@id	ui.theme_default	Standaard van thema
+@id	ui.style_preview	Voorbeeld
+@id	ui.save_preset_title	Stijlvoorinstelling opslaan
+@id	ui.preset_name	Naam van voorinstelling
+@id	ui.save	Opslaan

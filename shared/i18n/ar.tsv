@@ -2475,3 +2475,21 @@
 @id	ui.crop_no_original	الصورة الأصلية غير متاحة.
 @id	ui.crop_restored	تمت استعادة الصورة الأصلية
 @id	ui.crop_done	تم اقتصاص الصورة
+@id	ui.edit_styles	تحرير الأنماط...
+@id	ui.edit_styles_title	تحرير الأنماط
+@id	ui.style_preset_label	إعداد مسبق
+@id	ui.style_preset_default	افتراضي
+@id	ui.style_preset_onenote	OneNote
+@id	ui.style_preset_custom	مخصص
+@id	ui.save_preset	حفظ الإعداد المسبق...
+@id	ui.delete_preset	حذف الإعداد المسبق
+@id	ui.apply_globally	تطبيق عام
+@id	ui.apply_to_notebook	تطبيق على الدفتر
+@id	ui.use_global_styles	استخدام العام
+@id	ui.reset_style	إعادة تعيين النمط
+@id	ui.style_size	الحجم
+@id	ui.theme_default	افتراضي حسب السمة
+@id	ui.style_preview	معاينة
+@id	ui.save_preset_title	حفظ إعداد النمط المسبق
+@id	ui.preset_name	اسم الإعداد المسبق
+@id	ui.save	حفظ
