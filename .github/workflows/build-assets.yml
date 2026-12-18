@@ -1,0 +1,51 @@
+name: Build assets
+
+# Builds a versioned archive of the shared assets. It does not create a tag, a release or a deployment.
+# Run it by hand; the version must match the VERSION file on the branch it runs on.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to build, for example 0.0.38
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the version
+        env:
+          VERSION_INPUT: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          file_version="$(tr -d '[:space:]' < VERSION)"
+          [ "$file_version" = "$VERSION_INPUT" ] || { echo "::error::VERSION is $file_version, input is $VERSION_INPUT"; exit 1; }
+      - name: Build the archive and manifest
+        env:
+          VERSION_INPUT: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          name="notecraft-assets-$VERSION_INPUT"
+          mkdir -p dist
+          # Large LFS samples are manual-test only and are left out of the archive.
+          git ls-files -z -- shared ATTRIBUTION.md NOTICE LICENSE-MIT LICENSE-APACHE VERSION README.md \
+            | grep -z -v '^shared/fixtures/import/3p/onenote.rs/samples/Large' \
+            | tar --null -T - -czf "dist/$name.tar.gz" --transform "s,^,$name/,"
+          tar -tzf "dist/$name.tar.gz" | sed "s,^$name/,," | grep -v '^$' > dist/contents.txt
+          (cd dist && sha256sum "$name.tar.gz" > "$name.tar.gz.sha256")
+          echo "archive: $(du -h dist/$name.tar.gz | cut -f1)"
+          echo "entries: $(wc -l < dist/contents.txt)"
+      - name: Upload the dry-run archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: notecraft-assets-${{ inputs.version }}-dry-run
+          path: dist/
+          if-no-files-found: error
