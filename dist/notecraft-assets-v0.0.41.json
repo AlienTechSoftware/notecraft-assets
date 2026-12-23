@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "notecraft-assets",
+  "version": "0.0.41",
+  "compatibility": {
+    "core": "0.0.41"
+  },
+  "source_commit": "ab48decec015df5181300abab4d5b4e6e213e98d",
+  "artifacts": {
+    "html": {
+      "file": "notecraft-demo-html-v0.0.41.zip",
+      "sha256": "dc12bcf546d2c28158c142b5e13c2b342aa34192d83b2cf8122a1bfa2f5b205b",
+      "size": 40452488
+    },
+    "cmgfm": {
+      "file": "notecraft-demo-cmgfm-v0.0.41.zip",
+      "sha256": "bc389860533a82cb7d9551880603f6c5837f8108baae48f8b99df760a88838d5",
+      "size": 40388265
+    },
+    "all": {
+      "file": "notecraft-demo-all-v0.0.41.zip",
+      "sha256": "f86ae180c1be5dbd53e797228367595bf89d3a1408629e9c2d4ba460b5033e34",
+      "size": 80863435
+    }
+  },
+  "languages": [
+    "00-start",
+    "10-en",
+    "11-es",
+    "12-fr",
+    "13-de",
+    "14-hi",
+    "15-ru",
+    "16-zh",
+    "17-ja",
+    "18-ko",
+    "19-tr",
+    "20-ar",
+    "21-fa",
+    "22-ur",
+    "23-he",
+    "24-pl",
+    "25-pt",
+    "26-uk",
+    "27-hu"
+  ],
+  "parity": "passed",
+  "file_counts": {
+    "html": 1032,
+    "cmgfm": 1032
+  }
+}
